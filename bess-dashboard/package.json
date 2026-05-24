@@ -1,0 +1,13 @@
+{
+  "name": "bess-market-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BESS, PCS & MV-Skid Market Survey Dashboard — 101 OEMs · 2026 Vol. 01",
+  "scripts": {
+    "dev": "npx serve .",
+    "preview": "npx serve ."
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
